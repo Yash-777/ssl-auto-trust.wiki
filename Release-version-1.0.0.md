@@ -327,3 +327,54 @@ Packages
 ```
 
 </details>
+
+----
+
+> https://github.com/Yash-777/ssl-auto-trust/releases/tag/v1.0.0
+
+```git
+srika@DESKTOP-AQ6ANC1 MINGW64 /c/Yashwanth/WorkSetup/SSL_Auto_Trust (main)
+$ git pull origin main
+From https://github.com/Yash-777/ssl-auto-trust
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+srika@DESKTOP-AQ6ANC1 MINGW64 /c/Yashwanth/WorkSetup/SSL_Auto_Trust (main)
+$ git checkout -b release/1.0.0
+Switched to a new branch 'release/1.0.0'
+
+srika@DESKTOP-AQ6ANC1 MINGW64 /c/Yashwanth/WorkSetup/SSL_Auto_Trust (release/1.0.0)
+$ git push origin release/1.0.0
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0
+remote:
+remote: Create a pull request for 'release/1.0.0' on GitHub by visiting:
+remote:      https://github.com/Yash-777/ssl-auto-trust/pull/new/release/1.0.0
+remote:
+To https://github.com/Yash-777/ssl-auto-trust.git
+ * [new branch]      release/1.0.0 -> release/1.0.0
+
+srika@DESKTOP-AQ6ANC1 MINGW64 /c/Yashwanth/WorkSetup/SSL_Auto_Trust (release/1.0.0)
+$ git tag -a v1.0.0 -m "v1.0.0 — Initial release
+>
+> Zero-config Spring Boot 2.x starter that auto-trusts ZScaler and corporate-proxy
+> TLS certificates. Fixes PKIX path building failed before any @Bean runs.
+>
+> Highlights:
+> - SslAutoTrustInitializer fires at ApplicationEnvironmentPreparedEvent (earliest hook)
+> - Three-tier logging: SLF4J -> JUL -> System.out
+> - ssl.auto-trust.enabled=false by default (safe explicit opt-in)
+> - @EnableSslAutoTrust annotation support
+> - NEW/SKIP/UPDATE cert sync — no redundant re-fetches after first run
+> - Java 8+, Spring Boot 2.0.x-2.7.x, Windows/Linux/macOS
+>
+> Artifacts: io.github.yash-777:ssl-auto-trust-spring-boot-starter:1.0.0"
+
+srika@DESKTOP-AQ6ANC1 MINGW64 /c/Yashwanth/WorkSetup/SSL_Auto_Trust (release/1.0.0)
+$ git push origin v1.0.0
+Enumerating objects: 1, done.
+Counting objects: 100% (1/1), done.
+Writing objects: 100% (1/1), 573 bytes | 573.00 KiB/s, done.
+Total 1 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/Yash-777/ssl-auto-trust.git
+ * [new tag]         v1.0.0 -> v1.0.0
+```
